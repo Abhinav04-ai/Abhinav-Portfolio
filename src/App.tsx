@@ -255,7 +255,7 @@ function About() {
   return (
     <section className="section section-shell" id="about">
       <div className="about-grid">
-        <SectionHeading eyebrow="A LITTLE ABOUT ME" title={<>Curiosity is a<br />good place to start.</>} />
+        <SectionHeading eyebrow="A LITTLE ABOUT ME" title={<>There is no<br />alternate of Hardwork.</>} />
         <div className="about-content">
           <p className="about-lead">{portfolio.about}</p>
           <div className="about-facts">
